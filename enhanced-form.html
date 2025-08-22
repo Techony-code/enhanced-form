@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Content & Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        form { max-width: 600px; }
+        fieldset { margin: 20px 0; padding: 15px; }
+        legend { font-weight: bold; }
+        .error { color: red; font-size: 0.9em; display: none; }
+        input:invalid + .error { display: block; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Learning Hub</h1>
+    </header>
+
+    <main>
+        <!-- Ordered List Section -->
+        <section>
+            <h2>Learning Steps</h2>
+            <ol>
+                <li>Understand HTML5 basics</li>
+                <li>Practice with lists and tables</li>
+                <li>Embed multimedia content</li>
+                <li>Master form creation and validation</li>
+            </ol>
+        </section>
+
+        <!-- Table Section -->
+        <section>
+            <h2>Course Schedule</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Topic</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>HTML5 Introduction</td>
+                        <td>2 hours</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Forms and Validation</td>
+                        <td>3 hours</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Media Integration</td>
+                        <td>2.5 hours</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Media Section -->
+        <section>
+            <h2>Multimedia Resources</h2>
+            <figure>
+                <img src="assets/iron.jpeg" alt="Sample learning image" width="300" height="150">
+                <figcaption>Sample image representing a learning module.</figcaption>
+            </figure>
+            <audio controls>
+                <source src="assets/01 - Burn.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <video controls width="400">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
+
+        <!-- Form Section -->
+        <section>
+            <h2>Registration Form</h2>
+            <form action="/submit" method="post" novalidate>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div>
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" required minlength="2" maxlength="50" placeholder="Enter your full name">
+                        <span class="error">Name must be at least 2 characters long.</span>
+                    </div>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="example@domain.com" autocomplete="email">
+                        <span class="error">Please enter a valid email address.</span>
+                    </div>
+                    <div>
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob" required max="2010-12-31">
+                        <span class="error">Date must be before 2011.</span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Course Preferences</legend>
+                    <div>
+                        <label for="course">Select Course:</label>
+                        <select id="course" name="course" required>
+                            <option value="">Choose a course</option>
+                            <option value="html">HTML5 Mastery</option>
+                            <option value="css">CSS Fundamentals</option>
+                            <option value="js">JavaScript Basics</option>
+                        </select>
+                        <span class="error">Please select a course.</span>
+                    </div>
+                    <div>
+                        <label>Experience Level:</label>
+                        <input type="radio" id="beginner" name="level" value
